@@ -1,0 +1,31 @@
+## Build output
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Debug symbols and generated docs
+*.pdb
+*.xml
+
+## Test results
+TestResults/
+*.trx
+coverage/
+coverage.cobertura.xml
+
+## NuGet
+packages/
+*.nupkg
+project.lock.json
+project.assets.json
+
+## OS files
+Thumbs.db
+Desktop.ini
+

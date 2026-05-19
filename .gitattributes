@@ -1,0 +1,11 @@
+* text=auto
+
+*.sln text eol=crlf
+*.vb text eol=crlf
+*.vbproj text eol=crlf
+*.resx text eol=crlf
+*.config text eol=crlf
+
+*.png binary
+*.ico binary
+
