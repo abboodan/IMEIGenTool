@@ -34,6 +34,11 @@ IMEIGenTool is a small Windows Forms utility for generating and validating IMEI 
 dotnet build .\IMEIGenTool.sln
 ```
 
+## Download
+
+Compiled Windows builds are published automatically on every push to `main`.
+Open the repository's GitHub Releases page and download the latest `IMEIGenTool-v*.zip` asset.
+
 ## Test
 
 ```powershell
